@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    // Core behavior
+    "module": "es2020",
+    "moduleResolution": "bundler",
+    "target": "ESNext",
+    "lib": ["ESNext"],
+
+    // Quality of life
+    "rootDir": "src",
+    "outDir": "dist",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+
+    // Editor compatibility
+    "resolvePackageJsonExports": true,
+    "resolvePackageJsonImports": true,
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Optional: suppress old deprecation warnings
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "tests"]
+}
